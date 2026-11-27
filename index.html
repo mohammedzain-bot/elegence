@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELEGANCE | Haute Party Wear & Designer Evening Gowns</title>
+  <meta name="description" content="Discover luxurious women's party-wear, red carpet evening gowns, cocktail dresses, and bespoke festive couture by ELEGANCE. Dress Beautifully. Feel Unforgettable.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23C5A15B'>✦</text></svg>">
+
+  <!-- Google Fonts: Cormorant Garamond, Montserrat, Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@200;300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Global Overlay for Drawers/Modals -->
+  <div id="backdrop" class="backdrop"></div>
+
+  <!-- Announcement Bar -->
+  <aside class="announcement-bar" aria-label="Announcement">
+    <div class="announcement-content">
+      <span class="announcement-sparkle">✦</span>
+      <p class="announcement-text" id="announcementTicker">
+        Complimentary Worldwide Express Courier on Orders Over $350 | Code: <strong class="copy-promo-mini" title="Click to copy code">SOIRÉE20</strong>
+      </p>
+      <span class="announcement-sparkle">✦</span>
+    </div>
+    <div class="announcement-actions">
+      <div class="currency-selector">
+        <select id="currencySelect" aria-label="Select Currency">
+          <option value="USD">USD ($)</option>
+          <option value="EUR">EUR (€)</option>
+          <option value="GBP">GBP (£)</option>
+          <option value="INR">INR (₹)</option>
+          <option value="AED">AED (AED)</option>
+        </select>
+      </div>
+      <a href="#vip" class="atelier-vip-link">VIP Salon</a>
+    </div>
+  </aside>
+
+  <!-- Main Luxury Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner container">
+      <!-- Mobile Menu Button -->
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Navigation Menu">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <!-- Left Secondary Nav (Desktop) -->
+      <nav class="desktop-subnav">
+        <a href="#collections-hub" class="nav-link">Collections</a>
+        <a href="#catalog" class="nav-link">Haute Shop</a>
+        <a href="#atelier" class="nav-link">The Atelier</a>
+      </nav>
+
+      <!-- Central Brand Logo -->
+      <div class="brand-brandmark">
+        <a href="#" class="brand-link" aria-label="ELEGANCE Home">
+          <span class="brand-crest">✦ &nbsp; ATELIER &nbsp; ✦</span>
+          <h1 class="brand-logo">ELEGANCE</h1>
+          <p class="brand-tagline">Dress Beautifully. Feel Unforgettable.</p>
+        </a>
+      </div>
+
+      <!-- Right Utility Actions -->
+      <div class="header-utilities">
+        <button class="utility-btn search-trigger" id="searchTriggerBtn" aria-label="Search Collection" title="Search dresses">
+          <i data-lucide="search"></i>
+          <span class="utility-label desktop-only">Search</span>
+        </button>
+
+        <button class="utility-btn wishlist-trigger" id="wishlistTriggerBtn" aria-label="View Wishlist" title="Your saved pieces">
+          <i data-lucide="heart"></i>
+          <span class="badge-count" id="wishlistCount">0</span>
+          <span class="utility-label desktop-only">Wishlist</span>
+        </button>
+
+        <button class="utility-btn cart-trigger" id="cartTriggerBtn" aria-label="View Shopping Bag" title="Shopping Bag">
+          <i data-lucide="shopping-bag"></i>
+          <span class="badge-count" id="cartCount">0</span>
+          <span class="utility-label desktop-only">Bag (<span id="cartHeaderTotal">$0</span>)</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <nav class="primary-nav desktop-only" aria-label="Main Navigation">
+      <div class="container">
+        <ul class="nav-list">
+          <li><a href="#catalog" data-category="new-arrivals" class="cat-nav-link">New Arrivals</a></li>
+          <li><a href="#catalog" data-category="best-sellers" class="cat-nav-link">Best Sellers</a></li>
+          <li><a href="#catalog" data-category="party-wear" class="cat-nav-link">Party Wear</a></li>
+          <li><a href="#catalog" data-category="evening-gowns" class="cat-nav-link">Evening Gowns</a></li>
+          <li><a href="#catalog" data-category="cocktail-dresses" class="cat-nav-link">Cocktail Dresses</a></li>
+          <li><a href="#catalog" data-category="festive-wear" class="cat-nav-link">Festive Wear</a></li>
+          <li><a href="#exclusive-offers" class="cat-nav-link highlight-link">Private Offer</a></li>
+          <li><a href="#lookbook" class="cat-nav-link">Instagram Gallery</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="drawer-header">
+      <div class="drawer-logo">ELEGANCE</div>
+      <button class="drawer-close" id="mobileDrawerClose" aria-label="Close Menu">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <p class="drawer-tagline">"Dress Beautifully. Feel Unforgettable."</p>
+      <ul class="mobile-nav-links">
+        <li><a href="#catalog" data-category="all" class="mobile-link">All Creations</a></li>
+        <li><a href="#catalog" data-category="new-arrivals" class="mobile-link">New Arrivals</a></li>
+        <li><a href="#catalog" data-category="best-sellers" class="mobile-link">Best Sellers</a></li>
+        <li><a href="#catalog" data-category="party-wear" class="mobile-link">Party Wear</a></li>
+        <li><a href="#catalog" data-category="evening-gowns" class="mobile-link">Evening Gowns</a></li>
+        <li><a href="#catalog" data-category="cocktail-dresses" class="mobile-link">Cocktail Dresses</a></li>
+        <li><a href="#catalog" data-category="festive-wear" class="mobile-link">Festive Wear</a></li>
+        <li><a href="#exclusive-offers" class="mobile-link highlight-link">Exclusive Offers</a></li>
+        <li><a href="#testimonials" class="mobile-link">Client Reviews</a></li>
+        <li><a href="#lookbook" class="mobile-link">Instagram Gallery</a></li>
+      </ul>
+      <div class="mobile-concierge-card">
+        <p class="concierge-heading">Bespoke Styling Concierge</p>
+        <p class="concierge-sub">Connect with our Parisian stylist on WhatsApp for bespoke sizing & gala advice.</p>
+        <button class="btn btn-gold-outline w-full open-whatsapp-btn">
+          <i data-lucide="message-circle"></i> Chat via WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION: Full Screen Fashion Hero Banner -->
+    <section class="hero-section" id="hero">
+      <div class="hero-slider" id="heroSlider">
+        <!-- Slide 1 -->
+        <div class="hero-slide active" data-slide="0">
+          <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=2000&q=85');"></div>
+          <div class="hero-overlay"></div>
+          <div class="hero-content container">
+            <span class="hero-badge">✦ THE SPRING / SUMMER GALA COLLECTION ✦</span>
+            <h2 class="hero-heading">Your Moment.<br><em>Your Elegance.</em></h2>
+            <p class="hero-subtitle">Discover stunning party wear designed to make every moment special.</p>
+            <div class="hero-cta-group">
+              <a href="#catalog" class="btn btn-gold hero-btn">Shop Now</a>
+              <a href="#collections-hub" class="btn btn-glass hero-btn">Explore Collections</a>
+            </div>
+            <div class="hero-dress-tag">
+              <span class="dress-tag-dot"></span>
+              <span class="dress-tag-text">The Aurelia Champagne Silk Gown &bull; $680</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="hero-slide" data-slide="1">
+          <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=2000&q=85');"></div>
+          <div class="hero-overlay"></div>
+          <div class="hero-content container">
+            <span class="hero-badge">✦ RED CARPET COUTURE &bull; PARIS ATELIER ✦</span>
+            <h2 class="hero-heading">Unrivaled Glamour.<br><em>Sculpted Radiance.</em></h2>
+            <p class="hero-subtitle">Hand-sewn bugle sequins, velvet corsetry, and breathtaking red carpet silhouettes.</p>
+            <div class="hero-cta-group">
+              <a href="#catalog" data-category="evening-gowns" class="btn btn-gold hero-btn cat-nav-link">Explore Evening Gowns</a>
+              <a href="#exclusive-offers" class="btn btn-glass hero-btn">Private VIP Privilege</a>
+            </div>
+            <div class="hero-dress-tag">
+              <span class="dress-tag-dot"></span>
+              <span class="dress-tag-text">The Cassiopeia Noir Sequin Mermaid Gown &bull; $920</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="hero-slide" data-slide="2">
+          <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=2000&q=85');"></div>
+          <div class="hero-overlay"></div>
+          <div class="hero-content container">
+            <span class="hero-badge">✦ THE SOIRÉE & COCKTAIL EDIT ✦</span>
+            <h2 class="hero-heading">Effervescent Nights.<br><em>Dancing Lights.</em></h2>
+            <p class="hero-subtitle">Crystal mesh fringes, liquid plissé lamé, and captivating cocktail designs.</p>
+            <div class="hero-cta-group">
+              <a href="#catalog" data-category="cocktail-dresses" class="btn btn-gold hero-btn cat-nav-link">Shop Cocktail Dresses</a>
+              <a href="#catalog" data-category="party-wear" class="btn btn-glass hero-btn cat-nav-link">View Party Wear</a>
+            </div>
+            <div class="hero-dress-tag">
+              <span class="dress-tag-dot"></span>
+              <span class="dress-tag-text">The Vivienne Crystal Fringe Cocktail Dress &bull; $540</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide Controls -->
+      <div class="hero-controls container">
+        <div class="hero-indicators">
+          <button class="indicator-dot active" data-index="0" aria-label="Slide 1"></button>
+          <button class="indicator-dot" data-index="1" aria-label="Slide 2"></button>
+          <button class="indicator-dot" data-index="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="hero-arrows">
+          <button class="hero-arrow-btn" id="heroPrevBtn" aria-label="Previous Slide">
+            <i data-lucide="chevron-left"></i>
+          </button>
+          <button class="hero-arrow-btn" id="heroNextBtn" aria-label="Next Slide">
+            <i data-lucide="chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND VALUE PILLARS -->
+    <section class="brand-pillars-section">
+      <div class="container">
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-icon-box">
+              <i data-lucide="sparkles"></i>
+            </div>
+            <h3 class="pillar-title">Couture Craftsmanship</h3>
+            <p class="pillar-desc">Hand-sewn French seams, 22-momme Mulberry silks, and genuine Swarovski crystal beadwork.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon-box">
+              <i data-lucide="scissors"></i>
+            </div>
+            <h3 class="pillar-title">Bespoke Fit Atelier</h3>
+            <p class="pillar-desc">Custom hem lengths, tailored bust corsetry, and complimentary virtual sizing consultations.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon-box">
+              <i data-lucide="gift"></i>
+            </div>
+            <h3 class="pillar-title">White Glove Packaging</h3>
+            <p class="pillar-desc">Delivered in our signature gold-embossed keepsake hard-box with silk tissue & cedar hanger.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon-box">
+              <i data-lucide="message-circle"></i>
+            </div>
+            <h3 class="pillar-title">Personal VIP Stylist</h3>
+            <p class="pillar-desc">Instant 1-on-1 styling recommendations and black-tie gala accessorizing via WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLLECTIONS SHOWCASE HUB -->
+    <section class="collections-hub-section" id="collections-hub">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-eyebrow">HAUTE CURATION</span>
+          <h2 class="section-title">The Collections</h2>
+          <div class="section-divider">✦</div>
+          <p class="section-subtitle">Six distinct expressions of feminine glamour, handcrafted for every prestigious occasion.</p>
+        </div>
+
+        <div class="collections-mosaic">
+          <!-- 1. New Arrivals -->
+          <article class="collection-tile tile-large" data-cat="new-arrivals">
+            <div class="tile-image" style="background-image: url('https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=1200&q=85');"></div>
+            <div class="tile-overlay"></div>
+            <div class="tile-content">
+              <span class="tile-tag">Vernal Edit 2026</span>
+              <h3 class="tile-title">New Arrivals</h3>
+              <p class="tile-desc">The newest party silhouettes in fluid liquid silk and sculpted brocade.</p>
+              <a href="#catalog" class="tile-link cat-nav-link" data-category="new-arrivals">
+                <span>Explore New Arrivals</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. Best Sellers -->
+          <article class="collection-tile" data-cat="best-sellers">
+            <div class="tile-image" style="background-image: url('https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=800&q=85');"></div>
+            <div class="tile-overlay"></div>
+            <div class="tile-content">
+              <span class="tile-tag">Most Coveted</span>
+              <h3 class="tile-title">Best Sellers</h3>
+              <p class="tile-desc">Acclaimed gala masterpieces beloved across Paris, Monaco, and New York.</p>
+              <a href="#catalog" class="tile-link cat-nav-link" data-category="best-sellers">
+                <span>View Icons</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. Party Wear -->
+          <article class="collection-tile" data-cat="party-wear">
+            <div class="tile-image" style="background-image: url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=85');"></div>
+            <div class="tile-overlay"></div>
+            <div class="tile-content">
+              <span class="tile-tag">High Voltage</span>
+              <h3 class="tile-title">Party Wear</h3>
+              <p class="tile-desc">Sensual slips, shimmering lamé, and head-turning soirée silhouettes.</p>
+              <a href="#catalog" class="tile-link cat-nav-link" data-category="party-wear">
+                <span>Discover Party Wear</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. Evening Gowns -->
+          <article class="collection-tile" data-cat="evening-gowns">
+            <div class="tile-image" style="background-image: url('https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=800&q=85');"></div>
+            <div class="tile-overlay"></div>
+            <div class="tile-content">
+              <span class="tile-tag">Grand Soirée</span>
+              <h3 class="tile-title">Evening Gowns</h3>
+              <p class="tile-desc">Dramatic chapel trains, internal steel corsetry, and pure silk columns.</p>
+              <a href="#catalog" class="tile-link cat-nav-link" data-category="evening-gowns">
+                <span>Shop Evening Gowns</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 5. Cocktail Dresses -->
+          <article class="collection-tile" data-cat="cocktail-dresses">
+            <div class="tile-image" style="background-image: url('https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=85');"></div>
+            <div class="tile-overlay"></div>
+            <div class="tile-content">
+              <span class="tile-tag">Chic & Daring</span>
+              <h3 class="tile-title">Cocktail Dresses</h3>
+              <p class="tile-desc">Crystal fringe trims, ostrich plumes, and micro plissé lamé.</p>
+              <a href="#catalog" class="tile-link cat-nav-link" data-category="cocktail-dresses">
+                <span>View Cocktail Dresses</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. Festive Wear -->
+          <article class="collection-tile" data-cat="festive-wear">
+            <div class="tile-image" style="background-image: url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=85');"></div>
+            <div class="tile-overlay"></div>
+            <div class="tile-content">
+              <span class="tile-tag">Opulent Heritage</span>
+              <h3 class="tile-title">Festive Wear</h3>
+              <p class="tile-desc">Pure gold zari brocade, zardozi hand-embroidery, and regal anarkali gowns.</p>
+              <a href="#catalog" class="tile-link cat-nav-link" data-category="festive-wear">
+                <span>Explore Festive Wear</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOPPING FUNCTIONALITY & CATALOG SECTION -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header text-center">
+          <span class="section-eyebrow">HAUTE BOUTIQUE</span>
+          <h2 class="section-title">Party Wear Catalog</h2>
+          <div class="section-divider">✦</div>
+          <p class="section-subtitle">Exquisite party dresses crafted for life's most unforgettable occasions.</p>
+        </div>
+
+        <!-- Filter Control Bar -->
+        <div class="catalog-controls">
+          <!-- Category Tabs -->
+          <div class="category-tabs-scroll">
+            <div class="category-tabs" id="categoryTabs" role="tablist">
+              <button class="category-tab active" data-category="all" role="tab" aria-selected="true">
+                All Creations
+              </button>
+              <button class="category-tab" data-category="new-arrivals" role="tab" aria-selected="false">
+                New Arrivals
+              </button>
+              <button class="category-tab" data-category="best-sellers" role="tab" aria-selected="false">
+                Best Sellers
+              </button>
+              <button class="category-tab" data-category="party-wear" role="tab" aria-selected="false">
+                Party Wear
+              </button>
+              <button class="category-tab" data-category="evening-gowns" role="tab" aria-selected="false">
+                Evening Gowns
+              </button>
+              <button class="category-tab" data-category="cocktail-dresses" role="tab" aria-selected="false">
+                Cocktail Dresses
+              </button>
+              <button class="category-tab" data-category="festive-wear" role="tab" aria-selected="false">
+                Festive Wear
+              </button>
+            </div>
+          </div>
+
+          <!-- Utility Filter & Sort Bar -->
+          <div class="filter-utility-bar">
+            <!-- Filter Drawer Toggle -->
+            <button class="btn btn-filter-toggle" id="openFilterDrawerBtn">
+              <i data-lucide="sliders-horizontal"></i>
+              <span>Refine Attributes</span>
+              <span class="active-filter-badge" id="activeFilterBadge" style="display:none;">0</span>
+            </button>
+
+            <!-- Search input mini -->
+            <div class="catalog-search-wrap">
+              <i data-lucide="search" class="search-icon-input"></i>
+              <input type="text" id="catalogSearchInput" placeholder="Search silhouettes, silk, crystals..." aria-label="Search catalog">
+              <button id="clearSearchBtn" class="clear-search-btn" style="display:none;">&times;</button>
+            </div>
+
+            <!-- Sort By -->
+            <div class="sort-selector-wrap">
+              <label for="sortSelect" class="sort-label">Sort:</label>
+              <select id="sortSelect" class="sort-select" aria-label="Sort products">
+                <option value="featured">Most Coveted</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating">Highest Rated</option>
+                <option value="newest">Newest Atelier Arrivals</option>
+              </select>
+            </div>
+
+            <!-- Results Counter -->
+            <div class="catalog-count" id="catalogCount">
+              Showing 12 Creations
+            </div>
+          </div>
+
+          <!-- Active Filter Tags Row -->
+          <div class="active-filter-chips" id="activeFilterChips"></div>
+        </div>
+
+        <!-- Main Product Grid Layout (with optional side filters or slide-out drawer) -->
+        <div class="catalog-layout">
+          <!-- Desktop Persistent Filter Sidebar -->
+          <aside class="desktop-filter-sidebar" id="desktopFilterSidebar">
+            <div class="filter-group">
+              <div class="filter-header">
+                <h4>Collections</h4>
+              </div>
+              <ul class="filter-options-list" id="sidebarCategoryList">
+                <!-- Dynamically populated or static -->
+              </ul>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-header">
+                <h4>Atelier Size</h4>
+                <button class="filter-reset-link" id="resetSizeFilterBtn">Reset</button>
+              </div>
+              <div class="size-chips-grid" id="sidebarSizeGrid">
+                <button class="size-chip" data-size="XS">XS</button>
+                <button class="size-chip" data-size="S">S</button>
+                <button class="size-chip" data-size="M">M</button>
+                <button class="size-chip" data-size="L">L</button>
+                <button class="size-chip" data-size="XL">XL</button>
+                <button class="size-chip" data-size="Custom">Custom</button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-header">
+                <h4>Haute Palette</h4>
+                <button class="filter-reset-link" id="resetColorFilterBtn">Reset</button>
+              </div>
+              <div class="color-swatches-grid" id="sidebarColorGrid">
+                <button class="swatch-btn" data-color="Champagne Gold" title="Champagne Gold" style="background-color: #C5A15B;"></button>
+                <button class="swatch-btn" data-color="Warm Beige" title="Warm Beige" style="background-color: #E8D8C3;"></button>
+                <button class="swatch-btn" data-color="Pearl Ivory" title="Pearl Ivory" style="background-color: #FFF9F0; border: 1px solid #d4c8b8;"></button>
+                <button class="swatch-btn" data-color="Soft Taupe" title="Soft Taupe" style="background-color: #B49A83;"></button>
+                <button class="swatch-btn" data-color="Midnight Noir" title="Midnight Noir" style="background-color: #1A1817;"></button>
+                <button class="swatch-btn" data-color="Rose Quartz" title="Rose Quartz" style="background-color: #D8A48F;"></button>
+                <button class="swatch-btn" data-color="Emerald Royale" title="Emerald Royale" style="background-color: #1C3F34;"></button>
+                <button class="swatch-btn" data-color="Bordeaux Wine" title="Bordeaux Wine" style="background-color: #5C1D24;"></button>
+              </div>
+              <div class="color-selected-name" id="selectedColorLabel">All Palettes</div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-header">
+                <h4>Price Range</h4>
+                <span class="price-val-indicator" id="priceRangeIndicator">$1,500</span>
+              </div>
+              <input type="range" id="priceRangeSlider" min="400" max="1500" step="50" value="1500" class="price-slider">
+              <div class="price-range-labels">
+                <span>$400</span>
+                <span>$950</span>
+                <span>$1,500+</span>
+              </div>
+            </div>
+
+            <button class="btn btn-gold-outline w-full mt-4" id="clearAllFiltersBtn">
+              Clear All Filters
+            </button>
+          </aside>
+
+          <!-- Product Cards Grid -->
+          <div class="catalog-products-container">
+            <div class="products-grid" id="productsGrid">
+              <!-- Rendered via JavaScript -->
+            </div>
+
+            <!-- Empty State -->
+            <div class="no-products-found" id="noProductsFound" style="display: none;">
+              <i data-lucide="sparkles" class="empty-icon"></i>
+              <h3>No Creations Match Your Refinements</h3>
+              <p>Try resetting your size, colour, or price filters to view our full atelier collection.</p>
+              <button class="btn btn-gold" id="resetFiltersEmptyBtn">View All Creations</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXCLUSIVE OFFERS & PROMOTIONS SECTION -->
+    <section class="exclusive-offer-section" id="exclusive-offers">
+      <div class="container">
+        <div class="offer-card">
+          <div class="offer-shimmer-border"></div>
+          <div class="offer-inner">
+            <div class="offer-badge-pill">✦ PRIVATE SOIRÉE PRIVILEGE ✦</div>
+            <h2 class="offer-title">The Private Soirée Edit</h2>
+            <p class="offer-tagline">"Dress Beautifully. Feel Unforgettable."</p>
+            <p class="offer-description">
+              Receive an exclusive <strong>20% complimentary atelier privilege</strong> on your order over $400. Includes signature white glove hard-box packaging and complimentary bespoke alterations.
+            </p>
+
+            <!-- Countdown Timer -->
+            <div class="countdown-wrap">
+              <span class="countdown-label">Private Invitation Expires In:</span>
+              <div class="countdown-timer" id="countdownTimer">
+                <div class="timer-unit">
+                  <span class="timer-num" id="hoursNum">08</span>
+                  <span class="timer-txt">Hours</span>
+                </div>
+                <span class="timer-sep">:</span>
+                <div class="timer-unit">
+                  <span class="timer-num" id="minutesNum">42</span>
+                  <span class="timer-txt">Mins</span>
+                </div>
+                <span class="timer-sep">:</span>
+                <div class="timer-unit">
+                  <span class="timer-num" id="secondsNum">19</span>
+                  <span class="timer-txt">Secs</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Promo Code Copy Box -->
+            <div class="promo-code-container">
+              <div class="promo-code-box" id="promoCodeBtn" title="Click to copy code">
+                <span class="code-text">SOIRÉE20</span>
+                <span class="copy-action">
+                  <i data-lucide="copy" class="copy-icon"></i>
+                  <span class="copy-text">Copy Code</span>
+                </span>
+              </div>
+              <span class="code-copied-toast" id="codeCopiedToast">Code Copied to Clipboard!</span>
+            </div>
+
+            <div class="offer-actions">
+              <a href="#catalog" class="btn btn-gold">Redeem Privilege Now</a>
+              <button class="btn btn-gold-outline open-whatsapp-btn">
+                <i data-lucide="message-circle"></i> Speak with VIP Concierge
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATELIER CRAFTSMANSHIP SHOWCASE -->
+    <section class="atelier-story-section" id="atelier">
+      <div class="container">
+        <div class="atelier-grid">
+          <div class="atelier-visual">
+            <div class="atelier-image-stack">
+              <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=800&q=85" alt="Haute couture tailoring" class="atelier-img-main">
+              <div class="atelier-badge-float">
+                <span class="badge-num">100%</span>
+                <span class="badge-txt">Mulberry Silks & Hand Embroidery</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="atelier-content">
+            <span class="section-eyebrow">THE ELEGANCE ATELIER</span>
+            <h2 class="section-title">The Art of Dressing Unforgettably</h2>
+            <div class="section-divider-left">✦</div>
+            <p class="atelier-p">
+              Every creation bearing the <strong>ELEGANCE</strong> crest begins in our Paris design atelier. We believe a party gown is more than an ensemble—it is an armor of poise, a celebration of womanhood, and the key to commanding every room.
+            </p>
+            <p class="atelier-p">
+              From hand-rolling delicate French seams along 22-momme Mulberry silks to anchoring thousands of individual Austrian crystal beads, our artisans spend dozens of hours perfecting each piece for life's most unforgettable galas.
+            </p>
+
+            <div class="atelier-features">
+              <div class="feature-item">
+                <div class="feature-bullet">✦</div>
+                <div>
+                  <strong>Bespoke Silhouette Customization</strong>
+                  <p>Complimentary custom tailoring for waistlines, hem drops, and neckline depths.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-bullet">✦</div>
+                <div>
+                  <strong>Sustainable Luxury Textiles</strong>
+                  <p>Certified OEKO-TEX® Grade 6A pure mulberry silks and biodegradable crêpes.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="atelier-quote">
+              <p>"A woman does not simply wear an evening dress; she inhabits its radiance."</p>
+              <span>— Atelier Creative Director</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOMER TESTIMONIALS SECTION -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-eyebrow">VOICES OF ELEGANCE</span>
+          <h2 class="section-title">Gala & Society Testimonials</h2>
+          <div class="section-divider">✦</div>
+          <p class="section-subtitle">Read what distinguished patrons and gala hostesses say about their ELEGANCE experience.</p>
+        </div>
+
+        <div class="testimonials-grid" id="testimonialsGrid">
+          <!-- Rendered via JavaScript -->
+        </div>
+
+        <!-- VIP Press Badges -->
+        <div class="press-mentions">
+          <span class="press-label">As Celebrated In:</span>
+          <div class="press-logos">
+            <span class="press-item">VOGUE HAUTE</span>
+            <span class="press-dot">•</span>
+            <span class="press-item">HARPER'S BAZAAR</span>
+            <span class="press-dot">•</span>
+            <span class="press-item">L'OFFICIEL</span>
+            <span class="press-dot">•</span>
+            <span class="press-item">ELLE LUXE</span>
+            <span class="press-dot">•</span>
+            <span class="press-item">TATLER SOCIETY</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM FASHION GALLERY SECTION -->
+    <section class="instagram-section" id="lookbook">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-eyebrow">@ELEGANCE.COUTURE</span>
+          <h2 class="section-title">Instagram Fashion Gallery</h2>
+          <div class="section-divider">✦</div>
+          <p class="section-subtitle">Real moments of radiance. Click any look to shop the featured gown.</p>
+        </div>
+
+        <div class="instagram-grid" id="instagramGrid">
+          <!-- Rendered via JavaScript -->
+        </div>
+
+        <div class="instagram-footer text-center">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn btn-gold-outline">
+            <i data-lucide="instagram"></i> Follow @ELEGANCE.COUTURE
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIP ATELIER NEWSLETTER CLUB -->
+    <section class="newsletter-section" id="vip">
+      <div class="container">
+        <div class="newsletter-card">
+          <span class="newsletter-eyebrow">PRIVATE CLIENT INVITATION</span>
+          <h2 class="newsletter-heading">Join The ELEGANCE Circle</h2>
+          <p class="newsletter-subtitle">
+            Receive private salon invites, preview upcoming gala collections before the public, and enjoy a complimentary 10% welcome privilege on your debut creation.
+          </p>
+
+          <form class="newsletter-form" id="newsletterForm">
+            <div class="newsletter-input-group">
+              <input type="email" id="newsletterEmail" placeholder="Enter your email address..." required aria-label="Email address for newsletter">
+              <button type="submit" class="btn btn-gold">Request Invitation</button>
+            </div>
+            <div class="newsletter-success" id="newsletterSuccess" style="display:none;">
+              ✦ Welcome to The ELEGANCE Circle. Your personal invitation code <strong>WELCOME10</strong> has been reserved.
+            </div>
+          </form>
+          <p class="newsletter-disclaimer">We respect your discretion. Private correspondence only.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LUXURY FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-top container">
+      <div class="footer-col brand-col">
+        <h3 class="footer-logo">ELEGANCE</h3>
+        <p class="footer-tagline">"Dress Beautifully. Feel Unforgettable."</p>
+        <p class="footer-about">
+          A high-fashion luxury maison dedicated to sculpting party wear, evening gowns, and festive couture for discerning women worldwide.
+        </p>
+        <div class="boutique-addresses">
+          <p><strong>Paris:</strong> 12 Rue du Faubourg Saint-Honoré</p>
+          <p><strong>New York:</strong> 740 Madison Avenue, Manhattan</p>
+          <p><strong>London:</strong> 24 New Bond Street, Mayfair</p>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Collections</h4>
+        <ul class="footer-links">
+          <li><a href="#catalog" data-category="new-arrivals" class="cat-nav-link">New Arrivals</a></li>
+          <li><a href="#catalog" data-category="best-sellers" class="cat-nav-link">Best Sellers</a></li>
+          <li><a href="#catalog" data-category="party-wear" class="cat-nav-link">Party Wear Edit</a></li>
+          <li><a href="#catalog" data-category="evening-gowns" class="cat-nav-link">Evening Gowns</a></li>
+          <li><a href="#catalog" data-category="cocktail-dresses" class="cat-nav-link">Cocktail Dresses</a></li>
+          <li><a href="#catalog" data-category="festive-wear" class="cat-nav-link">Festive Heritage</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Client Services</h4>
+        <ul class="footer-links">
+          <li><a href="#" class="open-whatsapp-btn">Bespoke Styling Concierge</a></li>
+          <li><a href="#size-guide" id="openSizeGuideModalBtn">Atelier Size Guide & Fit</a></li>
+          <li><a href="#exclusive-offers">Private Client Privileges</a></li>
+          <li><a href="#checkout" id="trackOrderFooterBtn">White Glove Delivery & Returns</a></li>
+          <li><a href="#atelier">Textile Provenance & Care</a></li>
+          <li><a href="#" class="open-whatsapp-btn">WhatsApp Atelier Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Discreet Concierge</h4>
+        <p class="footer-contact-p">
+          Need assistance with dress sizing, delivery deadlines, or gala styling?
+        </p>
+        <button class="btn btn-gold-outline w-full open-whatsapp-btn mb-3">
+          <i data-lucide="message-circle"></i> Chat on WhatsApp
+        </button>
+        <p class="footer-phone">
+          <i data-lucide="phone"></i> Concierge: +1 (800) 843-5342
+        </p>
+        <p class="footer-email">
+          <i data-lucide="mail"></i> concierge@elegance-atelier.com
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <p class="copyright">&copy; 2026 ELEGANCE HAUTE COUTURE MAISON. ALL RIGHTS RESERVED.</p>
+      <div class="payment-badges">
+        <span class="pay-tag">VISA</span>
+        <span class="pay-tag">MASTERCARD</span>
+        <span class="pay-tag">AMEX</span>
+        <span class="pay-tag">APPLE PAY</span>
+        <span class="pay-tag">DISCOVER</span>
+        <span class="pay-tag">SECURE SSL 256-BIT</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODALS & DRAWERS ==================== -->
+
+  <!-- 1. QUICK VIEW PRODUCT MODAL -->
+  <div class="modal" id="quickViewModal" aria-hidden="true" role="dialog">
+    <div class="modal-dialog modal-lg">
+      <button class="modal-close-btn" id="quickViewCloseBtn" aria-label="Close modal">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-body quick-view-body" id="quickViewContent">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. CART SLIDE-OVER DRAWER -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-drawer-header">
+      <div class="cart-title-wrap">
+        <i data-lucide="shopping-bag"></i>
+        <h3>Your Shopping Bag</h3>
+        <span class="cart-drawer-count" id="cartDrawerCount">(0)</span>
+      </div>
+      <button class="drawer-close" id="cartDrawerClose" aria-label="Close Shopping Bag">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+
+    <!-- Free Shipping Progress -->
+    <div class="shipping-progress-box">
+      <p class="shipping-progress-text" id="shippingProgressText">
+        Add $350 more for Complimentary Express White Glove Delivery
+      </p>
+      <div class="shipping-progress-bar">
+        <div class="progress-fill" id="shippingProgressBar" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <!-- Cart Items List -->
+    <div class="cart-drawer-items" id="cartItemsContainer">
+      <!-- Items or Empty State -->
+    </div>
+
+    <!-- Cart Footer & Checkout -->
+    <div class="cart-drawer-footer" id="cartDrawerFooter">
+      <!-- Promo code input -->
+      <div class="cart-promo-row">
+        <input type="text" id="cartPromoInput" placeholder="Promo code (e.g. SOIRÉE20)">
+        <button type="button" id="applyPromoBtn" class="btn btn-sm btn-gold-outline">Apply</button>
+      </div>
+      <div class="promo-applied-tag" id="promoAppliedTag" style="display:none;">
+        <span>Promo code applied! (20% off)</span>
+        <button id="removePromoBtn">&times;</button>
+      </div>
+
+      <!-- Pricing Summary -->
+      <div class="cart-summary-lines">
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">$0</span>
+        </div>
+        <div class="summary-line discount-line" id="discountLine" style="display:none;">
+          <span>Privilege Privilege Discount</span>
+          <span id="cartDiscount">-$0</span>
+        </div>
+        <div class="summary-line">
+          <span>Express Courier</span>
+          <span id="cartShipping">Complimentary</span>
+        </div>
+        <div class="summary-line total-line">
+          <span>Estimated Total</span>
+          <span id="cartTotal">$0</span>
+        </div>
+      </div>
+
+      <div class="cart-actions-group">
+        <button class="btn btn-gold w-full" id="openCheckoutModalBtn">
+          <i data-lucide="lock"></i> Proceed to Secure Checkout
+        </button>
+        <button class="btn btn-text w-full mt-2" id="continueShoppingBtn">
+          Continue Perusing Collection
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 3. WISHLIST SLIDE-OVER DRAWER -->
+  <aside class="wishlist-drawer" id="wishlistDrawer" aria-hidden="true">
+    <div class="cart-drawer-header">
+      <div class="cart-title-wrap">
+        <i data-lucide="heart"></i>
+        <h3>Your Saved Atelier Pieces</h3>
+        <span class="cart-drawer-count" id="wishlistDrawerCount">(0)</span>
+      </div>
+      <button class="drawer-close" id="wishlistDrawerClose" aria-label="Close Wishlist">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+
+    <div class="wishlist-drawer-items" id="wishlistItemsContainer">
+      <!-- Dynamically filled -->
+    </div>
+  </aside>
+
+  <!-- 4. LIVE SEARCH MODAL -->
+  <div class="modal" id="searchModal" aria-hidden="true" role="dialog">
+    <div class="modal-dialog modal-md">
+      <div class="search-modal-header">
+        <div class="search-modal-input-wrap">
+          <i data-lucide="search"></i>
+          <input type="text" id="searchModalInput" placeholder="Search creations by name, fabric, or category..." autocomplete="off">
+        </div>
+        <button class="modal-close-btn" id="searchModalClose" aria-label="Close search">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <div class="search-modal-suggestions">
+        <span class="sugg-label">Popular Searches:</span>
+        <button class="sugg-pill" data-search="Silk">Silk Gowns</button>
+        <button class="sugg-pill" data-search="Sequin">Sequin Mermaid</button>
+        <button class="sugg-pill" data-search="Cocktail">Cocktail Fringe</button>
+        <button class="sugg-pill" data-search="Velvet">Emerald Velvet</button>
+        <button class="sugg-pill" data-search="Festive">Festive Brocade</button>
+      </div>
+
+      <div class="search-modal-results" id="searchResultsContainer">
+        <!-- Results or placeholder -->
+        <p class="search-placeholder">Begin typing to preview matching evening and party wear silhouettes.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. SECURE CHECKOUT MODAL -->
+  <div class="modal" id="checkoutModal" aria-hidden="true" role="dialog">
+    <div class="modal-dialog modal-xl">
+      <button class="modal-close-btn" id="checkoutModalClose" aria-label="Close checkout">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-body checkout-modal-body">
+        <!-- Left: Checkout Flow -->
+        <div class="checkout-form-container" id="checkoutFormStep">
+          <div class="checkout-steps-indicator">
+            <span class="step-num active">1. Shipping</span>
+            <span class="step-sep">&rarr;</span>
+            <span class="step-num">2. Payment</span>
+            <span class="step-sep">&rarr;</span>
+            <span class="step-num">3. Confirmation</span>
+          </div>
+
+          <h3 class="checkout-section-title">White Glove Delivery Details</h3>
+          <form id="checkoutForm" onsubmit="return false;">
+            <div class="form-row">
+              <div class="form-group half">
+                <label for="checkoutFirstName">First Name *</label>
+                <input type="text" id="checkoutFirstName" required placeholder="Elena" value="Elena">
+              </div>
+              <div class="form-group half">
+                <label for="checkoutLastName">Last Name *</label>
+                <input type="text" id="checkoutLastName" required placeholder="Vanderbilt" value="Vanderbilt">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="checkoutEmail">Email Address (For Discreet Tracking) *</label>
+              <input type="email" id="checkoutEmail" required placeholder="elena.vanderbilt@elegance-atelier.com" value="elena.v@example.com">
+            </div>
+
+            <div class="form-group">
+              <label for="checkoutAddress">Delivery Address *</label>
+              <input type="text" id="checkoutAddress" required placeholder="740 Park Avenue, Apt 14B" value="740 Park Avenue, Apt 14B">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group third">
+                <label for="checkoutCity">City *</label>
+                <input type="text" id="checkoutCity" required placeholder="New York" value="New York">
+              </div>
+              <div class="form-group third">
+                <label for="checkoutState">State / Region *</label>
+                <input type="text" id="checkoutState" required placeholder="NY" value="NY">
+              </div>
+              <div class="form-group third">
+                <label for="checkoutZip">Postal Code *</label>
+                <input type="text" id="checkoutZip" required placeholder="10021" value="10021">
+              </div>
+            </div>
+
+            <h3 class="checkout-section-title mt-4">Shipping Method</h3>
+            <div class="shipping-methods-selection">
+              <label class="shipping-option selected">
+                <input type="radio" name="shippingMethod" value="express" checked>
+                <div class="ship-info">
+                  <strong>Complimentary White Glove Courier (2-3 Business Days)</strong>
+                  <p>Hand-delivered in ribbon-tied luxury presentation box.</p>
+                </div>
+                <span class="ship-price">FREE</span>
+              </label>
+
+              <label class="shipping-option">
+                <input type="radio" name="shippingMethod" value="overnight">
+                <div class="ship-info">
+                  <strong>VIP Same-Day / Overnight Air Courier</strong>
+                  <p>Direct from Paris/NYC salon with security escort.</p>
+                </div>
+                <span class="ship-price">$45.00</span>
+              </label>
+            </div>
+
+            <h3 class="checkout-section-title mt-4">Secure Payment Method</h3>
+            <div class="payment-tabs">
+              <button type="button" class="pay-method-tab active" data-tab="card">
+                <i data-lucide="credit-card"></i> Credit Card
+              </button>
+              <button type="button" class="pay-method-tab" data-tab="apple">
+                <i data-lucide="smartphone"></i> Apple Pay
+              </button>
+            </div>
+
+            <div class="card-details-box" id="cardDetailsBox">
+              <div class="form-group">
+                <label for="cardNum">Card Number *</label>
+                <div class="card-input-wrapper">
+                  <input type="text" id="cardNum" placeholder="4242 &bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull; 4242" value="4532 8920 1204 8821" maxlength="19">
+                  <i data-lucide="lock" class="input-lock-icon"></i>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group half">
+                  <label for="cardExpiry">Expiration *</label>
+                  <input type="text" id="cardExpiry" placeholder="MM/YY" value="08/28" maxlength="5">
+                </div>
+                <div class="form-group half">
+                  <label for="cardCvc">CVC / CVV *</label>
+                  <input type="password" id="cardCvc" placeholder="882" value="882" maxlength="4">
+                </div>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-gold w-full mt-4" id="submitOrderBtn">
+              <i data-lucide="lock"></i> Place Secure Order &bull; <span id="checkoutSubmitTotal">$0</span>
+            </button>
+            <p class="secure-checkout-guarantee">
+              <i data-lucide="shield-check"></i> 256-Bit Bank-Grade Encryption &bull; 14-Day Complimentary Couture Returns
+            </p>
+          </form>
+        </div>
+
+        <!-- Success Step (Initially Hidden) -->
+        <div class="checkout-success-view" id="checkoutSuccessStep" style="display:none;">
+          <div class="success-icon-wrap">
+            <i data-lucide="check"></i>
+          </div>
+          <span class="success-eyebrow">ORDER CONFIRMED &bull; BESPOKE RECEIPT</span>
+          <h2 class="success-title">Thank You for Choosing ELEGANCE</h2>
+          <p class="success-msg">
+            Your haute couture order has been placed successfully. A bespoke confirmation email with luxury tracking details has been sent to your inbox.
+          </p>
+
+          <div class="receipt-card" id="receiptSummaryCard">
+            <!-- Dynamically generated receipt -->
+          </div>
+
+          <div class="success-actions">
+            <button class="btn btn-gold" id="printReceiptBtn">
+              <i data-lucide="printer"></i> Print Order Receipt
+            </button>
+            <button class="btn btn-gold-outline" id="finishCheckoutBtn">
+              Return to Haute Boutique
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Order Summary Sidebar -->
+        <div class="checkout-summary-sidebar" id="checkoutSummarySidebar">
+          <h4 class="summary-title">Your Order Summary</h4>
+          <div class="checkout-items-list" id="checkoutItemsList">
+            <!-- items -->
+          </div>
+          <div class="summary-totals-box">
+            <div class="total-row">
+              <span>Subtotal</span>
+              <span id="checkoutSubtotal">$0</span>
+            </div>
+            <div class="total-row" id="checkoutDiscountRow" style="display:none;">
+              <span>Privilege Discount</span>
+              <span id="checkoutDiscount">-$0</span>
+            </div>
+            <div class="total-row">
+              <span>White Glove Courier</span>
+              <span id="checkoutShipping">FREE</span>
+            </div>
+            <div class="total-row total-highlight">
+              <span>Total Amount</span>
+              <span id="checkoutFinalTotal">$0</span>
+            </div>
+          </div>
+          <div class="checkout-curated-badge">
+            <i data-lucide="award"></i>
+            <div>
+              <strong>ELEGANCE Authenticity Certificate</strong>
+              <p>Accompanied by serial number & designer signature.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. ATELIER SIZE GUIDE MODAL -->
+  <div class="modal" id="sizeGuideModal" aria-hidden="true" role="dialog">
+    <div class="modal-dialog modal-md">
+      <button class="modal-close-btn" id="sizeGuideCloseBtn" aria-label="Close size guide">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-body size-guide-body">
+        <h3 class="size-guide-title">ELEGANCE Sizing & Silhouette Guide</h3>
+        <p class="size-guide-intro">
+          Our party wear and evening dresses are tailored according to standard European and US couture specifications. For bespoke measurements, please consult our WhatsApp Stylist.
+        </p>
+
+        <div class="size-table-wrap">
+          <table class="size-table">
+            <thead>
+              <tr>
+                <th>Size</th>
+                <th>Bust (in)</th>
+                <th>Waist (in)</th>
+                <th>Hips (in)</th>
+                <th>US / UK</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>XS</strong></td>
+                <td>32 - 33"</td>
+                <td>24 - 25"</td>
+                <td>35 - 36"</td>
+                <td>US 0-2 / UK 4-6</td>
+              </tr>
+              <tr>
+                <td><strong>S</strong></td>
+                <td>34 - 35"</td>
+                <td>26 - 27"</td>
+                <td>37 - 38"</td>
+                <td>US 4-6 / UK 8-10</td>
+              </tr>
+              <tr>
+                <td><strong>M</strong></td>
+                <td>36 - 37"</td>
+                <td>28 - 29"</td>
+                <td>39 - 40"</td>
+                <td>US 8-10 / UK 12</td>
+              </tr>
+              <tr>
+                <td><strong>L</strong></td>
+                <td>38 - 40"</td>
+                <td>30 - 32"</td>
+                <td>41 - 43"</td>
+                <td>US 12-14 / UK 14-16</td>
+              </tr>
+              <tr>
+                <td><strong>XL</strong></td>
+                <td>41 - 43"</td>
+                <td>33 - 35"</td>
+                <td>44 - 46"</td>
+                <td>US 16 / UK 18</td>
+              </tr>
+              <tr>
+                <td><strong>Custom</strong></td>
+                <td colspan="4"><em>Bespoke tailored to your exact measurements at no extra fee.</em></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="size-guide-footer">
+          <p><strong>Unsure between sizes?</strong> Our bias-cut silks feature natural mechanical give, while corseted gowns are built with internal micro-lacing for precision fit.</p>
+          <button class="btn btn-gold-outline w-full open-whatsapp-btn mt-3">
+            <i data-lucide="message-circle"></i> Request Complimentary Size Advisory
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. WHATSAPP CONCIERGE FLOATING WIDGET & MODAL -->
+  <div class="whatsapp-floating-wrap">
+    <!-- Live Tooltip -->
+    <div class="whatsapp-tooltip" id="whatsappTooltip">
+      <span class="tooltip-pulse"></span>
+      <span>Virtual Stylist Online &bull; Chat on WhatsApp</span>
+    </div>
+
+    <!-- WhatsApp Floating Action Button -->
+    <button class="whatsapp-fab" id="whatsappFab" aria-label="Chat on WhatsApp with ELEGANCE Stylist">
+      <i data-lucide="message-circle" class="wa-icon"></i>
+    </button>
+  </div>
+
+  <!-- WhatsApp Dialog Card Popup -->
+  <div class="whatsapp-popup" id="whatsappPopup">
+    <div class="wa-popup-header">
+      <div class="wa-stylist-avatar">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Stylist Clotilde">
+        <span class="wa-status-dot"></span>
+      </div>
+      <div class="wa-header-info">
+        <h4>Clotilde &bull; Atelier Stylist</h4>
+        <p>ELEGANCE Paris Haute Salon &bull; Active Now</p>
+      </div>
+      <button class="wa-popup-close" id="waPopupClose" aria-label="Close stylist window">&times;</button>
+    </div>
+
+    <div class="wa-popup-body">
+      <div class="wa-chat-bubble">
+        <p>Bonjour! I am Clotilde, Head Stylist at ELEGANCE. How may I assist you with your upcoming gala or party ensemble today?</p>
+        <span class="wa-chat-time">Just now</span>
+      </div>
+
+      <div class="wa-quick-options">
+        <button class="wa-option-chip" data-msg="Bonjour Clotilde, I need recommendations for a black-tie gala event.">
+          ✨ Black-Tie Gala Advice
+        </button>
+        <button class="wa-option-chip" data-msg="Bonjour, could you help me choose the correct size for the Aurelia Silk Gown?">
+          📏 Sizing & Silhouette Help
+        </button>
+        <button class="wa-option-chip" data-msg="Hello! I would like to inquire about bespoke custom tailoring for an evening gown.">
+          ✂️ Bespoke Tailoring Request
+        </button>
+        <button class="wa-option-chip" data-msg="Hello, I would like to know if overnight express delivery is available for my event this weekend.">
+          📦 Urgent Event Delivery
+        </button>
+      </div>
+    </div>
+
+    <div class="wa-popup-footer">
+      <input type="text" id="waCustomMessage" placeholder="Type your inquiry for Clotilde...">
+      <button type="button" id="waSendBtn" class="wa-send-btn" aria-label="Send via WhatsApp">
+        <i data-lucide="send"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Application Scripts -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
